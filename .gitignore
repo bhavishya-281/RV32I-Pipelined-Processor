@@ -1,0 +1,16 @@
+# Simulator outputs and tool-generated state
+build/
+work/
+*.vcd
+*.wlf
+*.log
+*.jou
+*.pb
+*.wdb
+*.vvp
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
